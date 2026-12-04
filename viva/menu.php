@@ -1,5 +1,5 @@
 <?php
-session_start();
+include('verifica_login.php');
 ?>
 
 <!DOCTYPE html>
@@ -14,42 +14,88 @@ session_start();
 </head>
 
 <body style="background-color:  #4d000a;">
-    
-    <div>
-        <h3>
 
-        <?php
-        echo 'Bem-vindo, '.$_SESSION['nome']
-        ?>
+    <div>
+        <h3 style="color: #00000063;">
+
+            <?php
+            echo 'Usuário: ' . $_SESSION['nome']
+            ?>
         </h3>
     </div>
 
     <div class="container"
         style="background-color: rgba(0, 0, 0, 0.4); text-align:center;
-    width:80rem;margin-top:100px;padding:50px;border-radius:15px;">
-        <img src="assets/img/logo2.png" alt="" style="border-radius: 200px;  width: 200px;">
-        <h1 style="color:yellow">Menu Principal</h1>
-        <div>
-            <div class="row">
-                <div class="col">
-                    <img src="assets/img/colaborador.png" alt="">
-                </div>
-                <div class="col">
-                    <img src="assets/img/local.png" alt="">
-                </div>
-                <div class="col">
-                    <img src="assets/img/atividade.png" alt="">
-                </div>
-                <div class="col">
-                    <img src="assets/img/participante.png" alt="">
-                </div>
-                <div class="col">
-                    <img src="assets/img/inscricao.png" alt="">
-                </div>
+    width:80rem;margin-top:10px;padding:10px;border-radius:15px;">
+
+        <div class="row align-items-center">
+            <div class="col">
+                <img src="assets/img/logotransparente.png"
+                    alt="Logo"
+                    width="100">
+
+            </div>
+
+            <div class="col">
+                <h1 style="color: white;">Menu Principal</h1>
+            </div>
+
+            <div class="col">
+                
             </div>
         </div>
+
+    </div>
+
+
+    <div class="container"
+        style="background-color: rgba(0, 0, 0, 0.4); text-align:center;
+    width:80rem;margin-top:10px;padding:10px;border-radius:15px;">
+
+
+
+
+        <P></P>
+
+        <div class="row row-cols-5">
+            <div class="col">
+                <a href="colselect.php">
+                    <img src="assets/img/colaborador.png" alt="Colaborador" style="width: 150px; border-radius: 50px;">
+                </a>
+            </div>
+
+            <div class="col">
+                <a href="local.html">
+                    <img src="assets/img/local.png" alt="Local" style="width: 150px; border-radius: 50px;">
+                </a>
+            </div>
+
+            <div class="col">
+                <a href="atividade.html">
+                    <img src="assets/img/atividade.png" alt="Atividade" style="width: 150px; border-radius: 50px;">
+                </a>
+            </div>
+
+            <div class="col">
+                <a href="participante.html">
+                    <img src="assets/img/participante.png" alt="Participante" style="width: 150px; border-radius: 50px;">
+                </a>
+            </div>
+
+            <div class="col">
+                <a href="atividade.html">
+                    <img src="assets/img/inscricao.png" alt="Atividade" style="width: 150px; border-radius: 50px;">
+                </a>
+            </div>
+        </div>
+ <P style="color: white;"></P>
+
         <br>
-        <button type="submit" name="submit" class="btn-subtle theme-primary">Logout</button>
+        <a href="logout.php">
+            <button type="button" name="sair" class="btn-outline theme-secondary" style="color: white;">Logout</button>
+        </a>
+    </div>
+
     </div>
 </body>
 

@@ -1,5 +1,6 @@
 <?php
 session_start();
+
 ?>
 
 <!DOCTYPE html>
@@ -17,8 +18,9 @@ session_start();
 
     <div class="container"
         style="background-color: rgba(0, 0, 0, 0.4); text-align:center;
-    width:30rem;margin-top:100px;padding:50px;border-radius:20px;border-radius: 100px;">
-        <img src="assets/img/1.png" alt="" style="border-radius: 200px;">
+    width:30rem;margin-top:170px;padding:50px;border-radius:20px;border-radius: 100px;">
+
+        <img src="assets/img/logobranca_letra.png" alt="" style="border-radius: 70px;width: 200px;">
         <br>
         <br>
 
@@ -54,7 +56,7 @@ session_start();
 
 
             <br>
-            <button type="submit" name="submit" class="btn-subtle theme-inverse" style="color: rgba(94, 0, 0, 1);">Conectar</button>
+            <button type="submit" name="submit" class="btn-outline theme-secondary" style="color: rgba(255, 255, 255, 1);">Conectar</button>
         </form>
 
 
