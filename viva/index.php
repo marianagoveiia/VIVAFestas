@@ -56,7 +56,10 @@ session_start();
 
 
             <br>
-            <button type="submit" name="submit" class="btn-outline theme-secondary" style="color: rgba(255, 255, 255, 1);">Conectar</button>
+
+            
+
+                <button type="submit" name="submit" class="btn-outline theme-secondary" style="background-color: #4d000a; color: white; border: none;width: 100px;">Conectar</button>
         </form>
 
 

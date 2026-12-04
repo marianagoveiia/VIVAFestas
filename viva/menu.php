@@ -16,12 +16,12 @@ include('verifica_login.php');
 <body style="background-color:  #4d000a;">
 
     <div>
-        <h3 style="color: #00000063;">
+        <h4 style="color: #00000063;">
 
             <?php
             echo 'Usuário: ' . $_SESSION['nome']
             ?>
-        </h3>
+        </h4>
     </div>
 
     <div class="container"
@@ -41,7 +41,7 @@ include('verifica_login.php');
             </div>
 
             <div class="col">
-                
+
             </div>
         </div>
 
@@ -88,11 +88,12 @@ include('verifica_login.php');
                 </a>
             </div>
         </div>
- <P style="color: white;"></P>
+        <P style="color: white;"></P>
 
         <br>
+        <hr>
         <a href="logout.php">
-            <button type="button" name="sair" class="btn-outline theme-secondary" style="color: white;">Logout</button>
+            <button type="button" name="sair" class="btn" style="background-color: #4d000a; color: white; border: none;width: 100px;">Logout</button>
         </a>
     </div>
 

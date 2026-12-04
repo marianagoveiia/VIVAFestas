@@ -16,12 +16,12 @@ include('verifica_login.php');
 <body style="background-color:  #4d000a;">
 
     <div>
-        <h3 style="color: #00000063;">
+        <h4 style="color: #00000063;">
 
             <?php
             echo 'Usuário: ' . $_SESSION['nome']
             ?>
-        </h3>
+        </h4>
     </div>
 
     <div class="container"
@@ -46,13 +46,64 @@ include('verifica_login.php');
 
             <div class="col">
                 <a href="logout.php">
-                    <button class="btn-outline theme-secondary" style="color: white;">
-                        Logout ➝
-                    </button>
+
                 </a>
             </div>
         </div>
+
     </div>
+
+    <div class="container"
+        style="background-color: rgba(0, 0, 0, 0.4);
+    width: 80rem; margin-top: 10px; padding: 10px; border-radius: 10px;">
+
+        <div class="row align-items-center">
+
+            <div class="col">
+                <label class="form-label" style="color: white;text-align:center">
+                    Pesquisa Parcial
+                    <input class="form-control combobox-input"
+                        id="pesquisa" placeholder="Pesquisar">
+                </label>
+            </div>
+
+            <div class="col d-flex justify-content-center align-items-center">
+                <a href="local.html">
+                    <button class="btn" style="background-color: #4d000a; color: white; border: none;width: 200px;">
+                        Consultar
+                    </button>
+                </a>
+            </div>
+
+            <div class="col d-flex justify-content-center align-items-center">
+                <a href="colselect.php">
+                    <button class="btn" style="background-color: #4d000a; color: white; border: none;width: 200px;">
+                        Limpar
+                    </button>
+                </a>
+            </div>
+
+            <div class="col d-flex justify-content-center align-items-center">
+                <a href="participante.html">
+                    <button class="btn" style="background-color: #4d000a; color: white; border: none;width: 200px;">
+                        Incluir
+                    </button>
+                </a>
+            </div>
+
+            <div class="col d-flex justify-content-center align-items-center">
+                <a href="menu.php">
+                    <button class="btn" style="background-color: #4d000a; color: white; border: none;width: 200px;">
+                        Sair 
+                    </button>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+
+
 
 
     <div class="container"
