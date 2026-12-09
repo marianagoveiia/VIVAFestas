@@ -17,8 +17,14 @@ session_start();
 <body style="background-color: #4d000a;border-radius: 50px;">
 
     <div class="container"
-        style="background-color: rgba(0, 0, 0, 0.4); text-align:center;
-    width:30rem;margin-top:170px;padding:50px;border-radius:20px;border-radius: 100px;">
+        style="
+        background-color: rgba(0, 0, 0, 0.4);
+        text-align: center;
+        width: 480px;
+        margin: 100px auto;
+        padding: 50px;
+        border-radius: 20px;
+    ">
 
         <img src="assets/img/logobranca_letra.png" alt="" style="border-radius: 70px;width: 200px;">
         <br>
@@ -57,9 +63,9 @@ session_start();
 
             <br>
 
-            
 
-                <button type="submit" name="submit" class="btn-outline theme-secondary" style="background-color: #4d000a; color: white; border: none;width: 100px;">Conectar</button>
+
+            <button type="submit" name="submit" class="btn-outline theme-secondary" style="background-color: #4d000a; color: white; border: none;width: 100px;">Conectar</button>
         </form>
 
 
